@@ -13,7 +13,7 @@
 
 ---
 
-The wiki serves as the main hub for those working primarily with [Mike Lee](https://microbialomics.org/research) during their 2022 GeneLab summer internship. For our projects, we will be focusing on GeneLab's [Amplicon and Metagenomics](https://microbialomics.org/misc/amplicon_and_metagen) data processing. This will involve becoming familiar with how GeneLab (and many others) process these datatypes, processing some datasets, and working to add in new functionality to the workflows 👍 
+The wiki serves as the main hub for those working primarily with [Mike Lee](https://microbialomics.org/research) during their 2022 GeneLab summer internship. For our projects, we will be focusing on GeneLab's [Amplicon and Metagenomics](https://microbialomics.org/misc/amplicon_and_metagen) data processing. This will involve becoming familiar with how GeneLab (and many others) process these datatypes, processing some of GeneLab's datasets, and working to add in new functionality to the workflows 👍 
 
 This wiki will be updated throughout the project and then remain here forevermore afterwards 🙂
 
