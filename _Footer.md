@@ -1,1 +1,1 @@
-[**Home**](home) -- [**Recommended reading/material**](recommended-reading-material) -- [**Essential skills**](essential-skills) -- [**Tentative schedule**](tentative-schedule)
+[**Home**](home) -- [**Recommended materials to review**](recommended-materials-to-review) -- [**Essential skills**](essential-skills) -- [**Tentative schedule**](tentative-schedule)
