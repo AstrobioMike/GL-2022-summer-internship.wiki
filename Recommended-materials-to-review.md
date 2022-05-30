@@ -1,6 +1,3 @@
-
-### Foundational material about microbial ecology, amplicon sequencing, and metagenomics
-
 ---
 > Amplicon sequencing and metagenomics are complicated and nuanced topics, even more so than they may appear at first. So we will certainly be discussing the application and interpretation of these approaches a lot throughout the summer. Don't ever hesitate to ask anything about them 🙂 
 ---
