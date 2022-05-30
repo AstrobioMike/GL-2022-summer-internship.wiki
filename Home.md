@@ -21,6 +21,6 @@ This wiki will be updated throughout the project and then remain here forevermor
 
 # Wiki contents
 
-* [Recommended reading/materials](recommended-reading-materials)
+* [Recommended reading/materials](recommended-materials-to-review)
 * [Essential skills](essential-skills)
 * [Tentative Schedule](tentative-schedule)
