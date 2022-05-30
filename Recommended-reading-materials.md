@@ -17,5 +17,7 @@
 * [**Recovering **m**etagenome-**a**ssembled **g**enomes (MAGs)**](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/#july-22-2020)
   * One of the most powerful aspects of metagenomics is the ability to reconstruct and recover representative genomes (which is greatly enabled by read-recruitment, discussed in the video just above). This video covers the primary ways in which this is done.
 
-**NOTE**: The previous three videos are part of a [Microbial Omics online seminar/course](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/) organized by the [MerenLab](https://merenlab.org/). This course is a phenomenal resource overall, and I highly recommend watching the other videos too if interested in these things (I also hear the [Week 6 phylogenomics](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/#august-12-2020) one is pretty good 😏).
+<br>
+
+**NOTE**: The three videos pointed to above are part of a [Microbial Omics online seminar/course](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/) organized by the [MerenLab](https://merenlab.org/). This course is a phenomenal resource overall, and I highly recommend watching the other videos too if interested in these things (I also hear the [Week 6 phylogenomics](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/#august-12-2020) one is pretty good 😏).
 
