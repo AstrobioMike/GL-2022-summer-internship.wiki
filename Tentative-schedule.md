@@ -1,18 +1,205 @@
 ---
-> The primary goals of this project are to: develop an understanding of amplicon and metagenomics sequencing; become familiar with how GeneLab processes these datatypes; process some GeneLab datasets; and to help create functions (in python) for validating the outputs that will be integrated into GeneLab's larger developing V+V system. If there is sufficient time, we may also try to add in additional functionality to GeneLab's standard processing of metagenomics data. This schedule is open to changing throughout the summer 👍 
+> The primary goals of this project are to: develop an understanding of amplicon and metagenomics sequencing; become familiar with how GeneLab processes these datatypes; process some GeneLab datasets; help create functions (in python) for validating the outputs that will be integrated into GeneLab's larger developing V+V system; and to iron out the initial code for adding in additional functionality to GeneLab's standard processing of metagenomics data (generating coverage info for dereplicated MAGs across all samples). This schedule is open to changing throughout the summer 👍 
 ---
 
-|Dates | General Tasks | Deliverables |
-|:---:|---|---|
-| Week 1 <br> (8-Jun – 10-Jun) | - Read/view the [recommended materials](recommended-materials-to-review) <br> - Communicate some of the differences between amplicon sequencing and metagenomics (in any format you'd like, e.g., word document/slides/whatever) | - Any questions or points of discussion we can chat about <br> - An overview of some of the differences between amplicon sequencing and metagenomics | 
-| Week 2 <br> (13-Jun – 17-Jun) | - Go through the tutorials on the [essential skills page](essential-skills) if not already familiar with the topics covered there <br> - If able, install wanted/needed programs on local computer, and if we have access to a server, install wanted/needed programs there (what programs these will be will depend on our available working environment(s), and will be determined and discussed at the time) <br> - Review the overview figures of GeneLab's [amplicon](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data) and [metagenomics](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Metagenomics/Illumina#genelab-bioinformatics-processing-protocol-for-illumina-metagenomics-data) processing workflows, and try to put into words what each "bubble"/step that is visualized is doing, and visit/get links to the programs that are listed for them <br> - make a [HackMD](https://hackmd.io/) account if you don't already have one, and create a short page (about anything) demonstrating utility of the markdown syntax in HackMD (like having a table of contents, using headers, making a table, adding a codeblock with language-specific highlighting; see the [HackMD Features page](https://hackmd.io/c/tutorials/%2Fs%2Ffeatures) for help trying these out if unfamiliar) | - Questions/discussion points on any of the [essential skills page](essential-skills) tutorials <br> - Check/demonstrate that we have programs installed where we plan to be doing work <br> - Discuss what each "bubble"/step on the GeneLab overview figures is meant to do <br> - Link to created HackMD page | 
-| Week 3 <br> (20-Jun – 24-Jun) | - Run through this [amplicon dataset tutorial](https://astrobiomike.github.io/amplicon/dada2_workflow_ex) (in the binder there will probably be easiest) up to where the "Analysis" section begins (it is mostly in R, but the code isn't important here, just the processing concepts are what we care about right now). What major step of processing from this tutorial page is not a part of GeneLab's [amplicon processing workflow](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data)? Why might this be the case? <br> - Process a GeneLab metagenomics dataset with Snakemake (which dataset(s) will be determined then, based on what GeneLab needs done and our computational situation) | - Questions/discussion points about the amplicon processing tutorial <br> - Questions/discussion points about the metagenomics processing <br> - The outputs for the metagenomics processing | 
-| Week 4 <br> (27-Jun – 1-Jul) | - Working with provided GeneLab-processed amplicon dataset outputs, run the current V+V code that GeneLab utilizes to validate the outputs prior to releasing them to the public <br> - Look at the [current amplicon V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-amplicon), and begin making a HackMD page listing the main things that are being checked, including notes about how. Working with our metagenomics outputs from Week 3, run the current V+V code that GeneLab utilizes to validate the outputs prior to releasing to the public <br> - Look at the [current metagenomics V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-metagenomics), and begin making a separate HackMD page listing the main things that are being checked, including notes about how. <br> - For both of these, think about what each step is trying to check, how it is currently being checked, and if we can improve them (you can collaborate on the same HackMD pages if wanted, or work on individual ones) | - Newly created HackMD pages for how the current amplicon and metagenomics V+V is performed (include code examples for each item if wanted), including any notes about how we might be able to improve what we are trying to do | 
-| Week 5 <br> (4-Jul – 8-Jul) | | | 
-| Week 6 <br> (11-Jul – 15-Jul) | | | 
-| Week 7 <br> (18-Jul – 22-Jul) | | | 
-| Week 8* <br> (25-Jul – 29-Jul) | | | 
-| Week 9* <br> (1-Aug – 5-Aug) | | | 
-| Week 10 <br> (8-Aug – 12-Aug) | - Give final GeneLab presentation (~25 minutes + 5 minutes Q&A | | 
+* [Week 1 (8-Jun – 10-Jun)](#week-1)  
+* [Week 2 (13-Jun – 17-Jun)](#week-2)  
+* [Week 3 (20-Jun – 24-Jun)](#week-3)  
+* [Week 4 (27-Jun – 1-Jul)](#week-4)  
+* [Week 5 (4-Jul – 8-Jul)](#week-5)  
+* [Week 6 (11-Jul – 15-Jul)](#week-6)  
+* [Week 7 (18-Jul – 22-Jul)](#week-7)  
+* [Week 8* (25-Jul – 29-Jul)](#week-8)  
+* [Week 9* (1-Aug – 5-Aug)](#week-9)  
+* [Week 10 (8-Aug – 12-Aug)](#week-10)  
 
-\* for parts of these weeks Mike will be at an 11-day all-day everyday workshop, so will be only sporadically available. 
+\* for parts of these weeks Mike will be at an all-day everyday workshop, so will be only sporadically available.
+
+
+---
+
+
+#### <a name="week-1"></a> Week 1 (8-Jun – 10-Jun)  
+
+- Tasks
+  - Read/view the [recommended materials](recommended-materials-to-review)
+  - Communicate some of the differences between amplicon sequencing and metagenomics (in any format you'd like, e.g., word document/slides/whatever)
+
+- Deliverables
+  - Any questions or points of discussion we can chat about
+  - An overview of some of the differences between amplicon sequencing and metagenomics
+
+
+---
+
+
+#### <a name="week-2"></a> Week 2 (13-Jun – 17-Jun)  
+
+- Tasks
+  - Go through the tutorials on the [essential skills page](essential-skills) if not already familiar with the topics covered there
+  - Make a [HackMD](https://hackmd.io/) account if you don't already have one
+  - Learning things from the [HackMD Features page](https://hackmd.io/c/tutorials/%2Fs%2Ffeatures) and/or anywhere else, create a short HackMD page (about anything, the more outlandish the better) demonstrating your ability to use the markdown syntax in HackMD. Include things like:
+    - having a table of contents
+    - using headers
+    - making a table
+    - adding a codeblock with language-specific highlighting
+    - putting in images
+    - and anything else that catches your fancy
+  - Create a [github](https://github.com/) account if you don't already have one
+    - Create a new repository to be the main one for your internship this summer (name it whatever you'd like)
+    - Add a README.md file that has a link to this wiki (https://github.com/AstrobioMike/GL-2022-summer-internship/wiki), and make a section for links to HackMD pages you will create during this summer (for now just adding a link to the the first one described above)
+  - If able, install wanted/needed programs on your local computer, and if we have access to a server, install wanted/needed programs there
+    - what programs these will be will depend on our available working environment(s), and will be determined and discussed when this time comes
+  - Review the overview figures of GeneLab's [amplicon](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data) and [metagenomics](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Metagenomics/Illumina#genelab-bioinformatics-processing-protocol-for-illumina-metagenomics-data) processing workflows
+  - Create a new HackMD page for each where you try to put into words what each "bubble"/step that is visualized is doing, and visit/get links to the programs that are listed for them
+    - Feel free to work on this as a team, collaborating on the same HackMD pages, or making individual ones if wanted
+    - Add the links to the HackMD pages you created to your GitHub internship repository README.md page
+
+- Deliverables
+  - Questions/discussion points on any of the [essential skills page](essential-skills) tutorials
+  - Check/demonstrate that we have programs installed where we plan to be doing work
+  - A GitHub repository for the internship with a README.md currently holding:
+    - A link to this wiki
+    - A link to newly the created HackMD page (about anything) demonstrating ability to use markdown there including at least the items listed above
+    - Links to the newly created HackMD pages describing the major steps and providing links to the tools that are listed
+
+
+---
+
+
+#### <a name="week-3"></a> Week 3 (20-Jun – 24-Jun)  
+
+- Tasks
+  - Run through this [amplicon processing tutorial](https://astrobiomike.github.io/amplicon/dada2_workflow_ex)
+    - Working in the binder there will probably be easiest
+    - You can stop where the "Analysis" section begins
+    - This is mostly in R, but the code isn't important here, just the processing concepts are what we care about right now. So no worries if you are unfamiliar with R
+    - What major step of processing from this tutorial page is not a part of GeneLab's [amplicon processing workflow](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data)?
+      - Why might this be the case? 
+  - Process a GeneLab metagenomics dataset with Snakemake
+    - Being familiar with Snakemake isn't necessary to use it for this, just familiarity with the command-line is needed
+    - Which dataset(s) this will be will be determined then, based on what GeneLab needs done and our computational situation
+    - Put all command-line code that is used into a new HackMD page
+
+- Deliverables
+  - Questions/discussion points about the amplicon processing tutorial
+  - Questions/discussion points about the metagenomics processing
+  - A new HackMD page holding any command-line commands executed while setting up or running the metagenomics processing (and add the HackMD link to your GitHub README.md)
+  - The outputs of the metagenomics processing (how we share these will depend on the size of the dataset we end up using)
+
+
+---
+
+
+#### <a name="week-4"></a> Week 4 (27-Jun – 1-Jul)  
+
+- Tasks
+  - Working with provided GeneLab-processed amplicon dataset outputs, run the current V+V code that GeneLab utilizes to validate the outputs prior to releasing them to the public
+  - Look at the [current amplicon V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-amplicon)
+    - Begin making a new HackMD page listing the main things that are being checked, including notes about how they are being checked, and codeblocks of the relevant portion of the code 
+  - Working with our metagenomics outputs from Week 3, run the current V+V code that GeneLab utilizes
+  -  Look at the [current metagenomics V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-metagenomics)
+    - Begin making an additional HackMD page doing the same as above for amplicon (listing what is being checked, notes about how things are being checked, codeblocks of relevant portion of the code)
+  - For both of the above, think about what each step is trying to check, how it is being done, and if we can improve them
+  - For both of them, you can collaborate on the same HackMD pages if wanted, or work on individual ones
+
+- Deliverables
+  - Newly created HackMD pages for how the current amplicon and metagenomics V+V is performed, including what is being checked, how it's being checked, codeblocks with relevant code, and any notes about how we might be able to improve what we are trying to do
+  - Be sure to add the links to your GitHub README.md file
+
+
+---
+
+
+#### <a name="week-5"></a> Week 5 (4-Jul – 8-Jul)  
+
+We at GeneLab are going to be changing our automated V+V programs to fit into unified, organized implementation that Jonathan Oribello has been will be working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up.
+
+
+- Tasks
+  - For both amplicon and metagenomics, take one of the check functions from Week 4's work and modify it (or write a new one) such that it is in alignment with the system Jonathan has been building. This includes:
+    - Making it return a FlagEntry style dictionary object (we'll get details about this and its keys/values from Jonathan before the time comes)
+    - It has test function that tests it with included test data
+  - Once this is clear for doing it on one for each (amplicon and metagenomics), we're going to do it for all of the check functions
+    - Keep an eye out for things that can test on the same test data, so we keep the test data size and number of files as small as possible
+- This work can be done wherever you are most comfortable, and either done all together, or separately, whatever is easiest for you
+  - But however the work is done, be sure to be adding the code to your GitHub repository – either as python files or notebooks or whatever is appropriate for how you are doing the work
+    - Make a new directory in your internship repository that is specific to modifying/re-writing these checks
+    - Keep the code and test data updated there
+    - Create a README.md in that this new directory that shows how to use/test your code and test data
+      - This can be just documenting the process of how you were building and testing things, trying to explain things that I or someone else could jump into your code and start trying things
+      - If it's easier, you can make this usage page on a HackMD, and just put the link to that in this new directory's README.md
+- You can also do this work together or individually, whatever is preferred 👍 
+
+
+- Deliverables
+  - Code in a new directory in your internship GitHub repository
+
+
+---
+
+
+#### <a name="week-6"></a> Week 6 (11-Jul – 15-Jul)  
+
+- Tasks
+  - This is a continuation of Week 5
+
+- Deliverables
+  - Updated code in your internship GitHub repository
+
+
+---
+
+
+#### <a name="week-7"></a> Week 7 (18-Jul – 22-Jul)  
+
+
+
+- Tasks
+  - 
+
+- Deliverables
+  - 
+
+
+---
+
+
+#### <a name="week-8"></a> Week 8* (25-Jul – 29-Jul)  
+
+- Tasks
+  - 
+
+- Deliverables
+  - 
+
+
+---
+
+
+#### <a name="week-9"></a> Week 9* (1-Aug – 5-Aug)  
+
+- Tasks
+  - 
+
+- Deliverables
+  - 
+
+
+---
+
+
+#### <a name="week-10"></a> Week 10 (8-Aug – 12-Aug)  
+
+- Tasks
+  - Give final GeneLab presentation (~25 minutes + 5 minutes Q&A)
+
+- Deliverables
+  - Final GeneLab presentation
+
+
+---
+
+
+
+
