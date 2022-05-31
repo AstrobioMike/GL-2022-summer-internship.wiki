@@ -19,13 +19,13 @@
 ---
 
 
-#### <a name="week-1"></a> Week 1 (8-Jun – 10-Jun)  
+### <a name="week-1"></a> Week 1 (8-Jun – 10-Jun)  
 
-- Tasks
+- **Tasks**
   - Read/view the [recommended materials](recommended-materials-to-review)
   - Communicate some of the differences between amplicon sequencing and metagenomics (in any format you'd like, e.g., word document/slides/whatever)
 
-- Deliverables
+- **Deliverables**
   - Any questions or points of discussion we can chat about
   - An overview of some of the differences between amplicon sequencing and metagenomics
 
@@ -33,9 +33,9 @@
 ---
 
 
-#### <a name="week-2"></a> Week 2 (13-Jun – 17-Jun)  
+### <a name="week-2"></a> Week 2 (13-Jun – 17-Jun)  
 
-- Tasks
+- **Tasks**
   - Go through the tutorials on the [essential skills page](essential-skills) if not already familiar with the topics covered there
   - Make a [HackMD](https://hackmd.io/) account if you don't already have one
   - Learning things from the [HackMD Features page](https://hackmd.io/c/tutorials/%2Fs%2Ffeatures) and/or anywhere else, create a short HackMD page (about anything, the more outlandish the better) demonstrating your ability to use the markdown syntax in HackMD. Include things like:
@@ -55,7 +55,7 @@
     - Feel free to work on this as a team, collaborating on the same HackMD pages, or making individual ones if wanted
     - Add the links to the HackMD pages you created to your GitHub internship repository README.md page
 
-- Deliverables
+- **Deliverables**
   - Questions/discussion points on any of the [essential skills page](essential-skills) tutorials
   - Check/demonstrate that we have programs installed where we plan to be doing work
   - A GitHub repository for the internship with a README.md currently holding:
@@ -67,9 +67,9 @@
 ---
 
 
-#### <a name="week-3"></a> Week 3 (20-Jun – 24-Jun)  
+### <a name="week-3"></a> Week 3 (20-Jun – 24-Jun)  
 
-- Tasks
+- **Tasks**
   - Run through this [amplicon processing tutorial](https://astrobiomike.github.io/amplicon/dada2_workflow_ex)
     - Working in the binder there will probably be easiest
     - You can stop where the "Analysis" section begins
@@ -81,7 +81,7 @@
     - Which dataset(s) this will be will be determined then, based on what GeneLab needs done and our computational situation
     - Put all command-line code that is used into a new HackMD page
 
-- Deliverables
+- **Deliverables**
   - Questions/discussion points about the amplicon processing tutorial
   - Questions/discussion points about the metagenomics processing
   - A new HackMD page holding any command-line commands executed while setting up or running the metagenomics processing (and add the HackMD link to your GitHub README.md)
@@ -91,9 +91,9 @@
 ---
 
 
-#### <a name="week-4"></a> Week 4 (27-Jun – 1-Jul)  
+### <a name="week-4"></a> Week 4 (27-Jun – 1-Jul)  
 
-- Tasks
+- **Tasks**
   - Working with provided GeneLab-processed amplicon dataset outputs, run the current V+V code that GeneLab utilizes to validate the outputs prior to releasing them to the public
   - Look at the [current amplicon V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-amplicon)
     - Begin making a new HackMD page listing the main things that are being checked, including notes about how they are being checked, and codeblocks of the relevant portion of the code 
@@ -103,7 +103,7 @@
   - For both of the above, think about what each step is trying to check, how it is being done, and if we can improve them
   - For both of them, you can collaborate on the same HackMD pages if wanted, or work on individual ones
 
-- Deliverables
+- **Deliverables**
   - Newly created HackMD pages for how the current amplicon and metagenomics V+V is performed, including what is being checked, how it's being checked, codeblocks with relevant code, and any notes about how we might be able to improve what we are trying to do
   - Be sure to add the links to your GitHub README.md file
 
@@ -111,12 +111,12 @@
 ---
 
 
-#### <a name="week-5"></a> Week 5 (4-Jul – 8-Jul)  
+### <a name="week-5"></a> Week 5 (4-Jul – 8-Jul)  
 
 We at GeneLab are going to be changing our automated V+V programs to fit into unified, organized implementation that Jonathan Oribello has been will be working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up.
 
 
-- Tasks
+- **Tasks**
   - For both amplicon and metagenomics, take one of the check functions from Week 4's work and modify it (or write a new one) such that it is in alignment with the system Jonathan has been building. This includes:
     - Making it return a FlagEntry style dictionary object (we'll get details about this and its keys/values from Jonathan before the time comes)
     - It has test function that tests it with included test data
@@ -132,69 +132,92 @@ We at GeneLab are going to be changing our automated V+V programs to fit into un
 - You can also do this work together or individually, whatever is preferred 👍 
 
 
-- Deliverables
+- **Deliverables**
   - Code in a new directory in your internship GitHub repository
 
 
 ---
 
 
-#### <a name="week-6"></a> Week 6 (11-Jul – 15-Jul)  
+### <a name="week-6"></a> Week 6 (11-Jul – 15-Jul)  
 
-- Tasks
-  - This is a continuation of Week 5
+- **Tasks**
+  - This week will be a continuation of Week 5
 
-- Deliverables
+- **Deliverables**
   - Updated code in your internship GitHub repository
 
 
 ---
 
 
-#### <a name="week-7"></a> Week 7 (18-Jul – 22-Jul)  
+### <a name="week-7"></a> Week 7 (18-Jul – 22-Jul)  
+We learned about what MAGs are from our [recommended materials](recommended-materials-to-review). The current GeneLab metagenomics processing workflow recovers MAGs if possible, and provides information about them such as quality estimates, taxonomic classification, and functional annotations. But it doesn't currently provide information about the representation of those MAGs across the samples. From the currently produced outputs, we are going to: 1) de-replicate the recovered MAGs; 2) map each samples' reads to a database of our de-replicated MAGs; 3) create a table of mean coverage for each de-replicated MAG across all samples. Weeks 7, 8, and 9 are going to be dedicated to this. More detailed example pages will be created before we get here 🙂 
 
 
+- **Tasks**
+  - Read about [dRep](https://drep.readthedocs.io/en/latest/), the program we'll use to de-replicate our MAG genomes
+  - Install dRep (with conda)
+  - Run it on a set of MAGs (either from our metagenomics processing in Week 3 or another dataset we'll choose)
+  - Combine all of our MAGs into one file
+  - Install (with conda) and run bowtie2 to map the reads from one sample to our combined MAG genomes
+    - This will involve first making an index, and then mapping the reads (the bowtie2 documentation has an example [here](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml#getting-started-with-bowtie-2-lambda-phage-example)
+  - Read about the **s**equence **a**lignment **m**ap [(sam) format](https://en.wikipedia.org/wiki/SAM_(file_format))
+    - This is the output of our read-mapping, it tells us where the individual reads aligned to our reference (in this case, our MAG genomes) 
+    - We will mostly be working with that in a compressed form called "bam" for **b**inary **a**lignment **m**ap
+  - Install samtools (with conda) and `sort` and `index` our bam file
+  - Keep track of any code you run in a new HackMD page for this, and don't forget to add the link to it to our primary GitHub repository README.md file
+  
 
-- Tasks
-  - 
-
-- Deliverables
-  - 
-
-
----
-
-
-#### <a name="week-8"></a> Week 8* (25-Jul – 29-Jul)  
-
-- Tasks
-  - 
-
-- Deliverables
-  - 
-
-
----
-
-
-#### <a name="week-9"></a> Week 9* (1-Aug – 5-Aug)  
-
-- Tasks
-  - 
-
-- Deliverables
-  - 
+- **Deliverables**
+  - A de-replicated set of MAGs
+  - A sorted and indexed bam file for the one sample we did here
 
 
 ---
 
 
-#### <a name="week-10"></a> Week 10 (8-Aug – 12-Aug)  
+### <a name="week-8"></a> Week 8* (25-Jul – 29-Jul)  
+This continues what we started figuring out in Week 7.
 
-- Tasks
+- **Tasks**
+  - Figure out how we can pull out coverage information for all contigs from the bam file (bbmap has a program that can help us with this)
+    - This value for each contig is the mean coverage of that given contig
+    - For each MAG, we want to get the mean of all of its contigs' mean coverages
+      - This is the mean coverage of that MAG in that sample
+    - Track all commands executed in a new HackMD, and add the link to it to your internship repository primary README.md file
+    - Any python scripts you can add to your repository too
+
+- **Deliverables**
+  - The mean coverage of all MAGs in the sample we are working with
+  - A HackMD page detailing the code used to get the mean coverage for each MAG
+
+
+---
+
+
+### <a name="week-9"></a> Week 9* (1-Aug – 5-Aug)  
+This week is continuing what we've started figuring out in Weeks 7 and 8. So far we figured out the code to get coverage information for each de-replicated MAG in one sample, now we are going to do it for all samples.
+
+- **Tasks**
+  - Write something that will do what we figured out above, but for all samples we tell it. 
+  - Generate a table of MAG coverages across all samples of the dataset we are working with.
+  - Put all your code either in a HackMD, and/or into your internship GitHub repository.
+
+- **Deliverables**
+  - A table that has the mean coverage values of each de-replicated MAG across all samples of the dataset we are working with.
+  - An updated GitHub repository with the code for how this was done (with a link to the HackMD if there is one, or just the code in whatever format was used (python/unix/whatever).
+
+
+---
+
+
+### <a name="week-10"></a> Week 10 (8-Aug – 12-Aug)  
+
+- **Tasks**
   - Give final GeneLab presentation (~25 minutes + 5 minutes Q&A)
 
-- Deliverables
+- **Deliverables**
   - Final GeneLab presentation
 
 
