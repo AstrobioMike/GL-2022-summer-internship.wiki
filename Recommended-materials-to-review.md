@@ -18,3 +18,4 @@
 
 **NOTE**: The three videos pointed to above are part of a [Microbial Omics online seminar/course](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/) organized by the [MerenLab](https://merenlab.org/). This course is a phenomenal resource overall, and I highly recommend watching the other videos too if interested in these things (I also hear the [Week 6 phylogenomics](https://merenlab.org/2020/06/27/seminar-series-on-microbial-omics/#august-12-2020) one is pretty good 😏).
 
+Lastly, be sure to run through the tutorials on the [Essential skills](essential-skills) page too 👍 
