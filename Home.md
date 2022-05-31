@@ -21,4 +21,4 @@ This wiki will be updated throughout the project and then remain here forevermor
 
 * [Recommended materials to review](recommended-materials-to-review)
 * [Essential skills](essential-skills)
-* [Tentative Schedule](tentative-schedule)
+* [Schedule](schedule)
