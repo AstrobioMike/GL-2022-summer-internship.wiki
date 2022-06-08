@@ -24,6 +24,8 @@
 - **Tasks**
   - Read/view the [recommended materials](recommended-materials-to-review)
   - Communicate some of the differences between amplicon sequencing and metagenomics (in any format you'd like, e.g., word document/slides/whatever)
+  - Go through the [essential skills page](essential-skills)
+    - if they are things you're already familiar with, you of course don't need to revisit them, but for anything that is new or unfamiliar, it will help to do them 👍 
 
 - **Deliverables**
   - Any questions or points of discussion we can chat about
