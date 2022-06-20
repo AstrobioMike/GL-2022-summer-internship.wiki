@@ -50,8 +50,6 @@
   - Create a [github](https://github.com/) account if you don't already have one
     - Create a new repository to be the main one for your internship this summer (name it whatever you'd like)
     - Add a README.md file that has a link to this wiki (https://github.com/AstrobioMike/GL-2022-summer-internship/wiki), and make a section for links to HackMD pages you will create during this summer (for now just adding a link to the the first one described above)
-  - If able, install wanted/needed programs on your local computer, and if we have access to a server, install wanted/needed programs there
-    - what programs these will be will depend on our available working environment(s), and will be determined and discussed when this time comes
   - Review the overview figures of GeneLab's [amplicon](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data) and [metagenomics](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Metagenomics/Illumina#genelab-bioinformatics-processing-protocol-for-illumina-metagenomics-data) processing workflows
   - Create a new HackMD page for each where you try to put into words what each "bubble"/step that is visualized is doing, and visit/get links to the programs that are listed for them
     - Feel free to work on this as a team, collaborating on the same HackMD pages, or making individual ones if wanted
@@ -78,7 +76,7 @@
     - This is mostly in R, but the code isn't important here, just the processing concepts are what we care about right now. So no worries if you are unfamiliar with R
     - What major step of processing from this tutorial page is not a part of GeneLab's [amplicon processing workflow](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data)?
       - Why might this be the case? 
-  - Process a GeneLab metagenomics dataset with Snakemake
+  - Process a GeneLab metagenomics dataset with Snakemake **(we will cover more info on this in our Tuesday meeting this week)**
     - Being familiar with Snakemake isn't necessary to use it for this, just familiarity with the command-line is needed
     - Which dataset(s) this will be will be determined then, based on what GeneLab needs done and our computational situation
     - Put all command-line code that is used into a new HackMD page
