@@ -5,3 +5,4 @@
 * [Unix crash course](https://astrobiomike.github.io/unix/unix-intro)
 * [Scripting in Unix](https://astrobiomike.github.io/unix/scripting)
 * [An introduction to conda](https://astrobiomike.github.io/unix/conda-intro)
+* [An introduction to `screen`](https://astrobiomike.github.io/unix/screen-intro)
