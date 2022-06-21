@@ -93,12 +93,12 @@ snakemake --use-conda --conda-prefix ${CONDA_PREFIX}/envs -j 2 -p --dry-run
 ```
 
 > **Code Breakdown**  
-> `snakemake` - this is our base command, it specifies the program we want to use  
-> `--use-conda` – this specifies to use the conda environments included in the workflow  
-> `--conda-prefix` – this allows us to point to where the needed conda environments should be stored. This ensures it will use the environments that have already been built if they exist already. The value listed here, `${CONDA_PREFIX}/envs`, is the default location for conda environments (the variable `${CONDA_PREFIX}` will be expanded to the appropriate location on whichever system it is run on).  
-> `-j` – this lets us set how many jobs Snakemake should run concurrently (keep in mind that many of the thread and cpu parameters set in the config.yaml file will be multiplied by this)  
-> `-p` – specifies to print out each command being run to the screen  
-> `--dry-run` - specifies to check things and print out everything that would be run, but don't actually do anything  
+> - `snakemake` - this is our base command, it specifies the program we want to use  
+> - `--use-conda` – this specifies to use the conda environments included in the workflow  
+> - `--conda-prefix` – this allows us to point to where the needed conda environments should be stored. This ensures it will use the environments that have already been built if they exist already. The value listed here, `${CONDA_PREFIX}/envs`, is the default location for conda environments (the variable `${CONDA_PREFIX}` will be expanded to the appropriate location on whichever system it is run on).  
+> - `-j` – this lets us set how many jobs Snakemake should run concurrently (keep in mind that many of the thread and cpu parameters set in the config.yaml file will be multiplied by this)  
+> - `-p` – specifies to print out each command being run to the screen  
+> - `--dry-run` - specifies to check things and print out everything that would be run, but don't actually do anything  
 
 If it ends with yellow text listing all the jobs, it isn't seeing any problems currently, and we can start the real thing by removing the `--dry-run`:
 
