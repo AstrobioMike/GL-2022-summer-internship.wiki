@@ -122,7 +122,18 @@ If there were no errors and it finished successfully, we can close the `screen` 
 
 ```bash
 mv human-removed-reads/Human-read-removal-summary.tsv human-removed-reads/GLDS-286_Human-read-removal-summary.tsv
-column -ts $'\t' human-removed-reads/GLDS-286_Human-read-removal-summary.tsv
+column -ts $'\t' human-removed-reads/GLDS-286_Human-read-removal-summary.tsv | sed 's/^/# /'
+# Sample_ID    Total_fragments_before  Total_fragments_after  Percent_human_reads_removed
+# SRR11402514  5664                    5640                   0.43
+# SRR11402515  76931                   76632                  0.39
+# SRR11402516  34666                   34583                  0.24
+# SRR11402517  6399                    6380                   0.30
+# SRR11402518  180645                  180540                 0.06
+# SRR11402519  23435                   23395                  0.18
+# SRR11402520  34491930                34487308               0.02
+# SRR11402521  33161036                33158299               0.01
 ```
+
+That's **a lot** of variation in library depth 😞 
 
 If there was an error, we should leave the `screen` session so we keep that text, and let me know so we can look at it together 👍 
