@@ -53,7 +53,8 @@ cp ../unique-sample-IDs.txt .
 ## Modifying the configuration file
 This time the things we need to focus on changing are: 
 
-- `input_R1_suffix` and `input_R2_suffix` - look at the starting read files to see what these should be changed to)
+- `input_reads_dir` - the [relative path](https://astrobiomike.github.io/unix/getting-started#absolute-vs-relative-path) to where our reads are located (which is one directory above this workflow directory)
+- `input_R1_suffix` and `input_R2_suffix` - look at the starting read files to see what these should be changed to, we what this to be the part after the unique sample IDs
 - `REF_DB_ROOT_DIR` - for this system, this should be set to `/data3/Data_Processing/mlee/ref-dbs/`
 
 Remember we can use `nano` to edit the file:
@@ -61,3 +62,67 @@ Remember we can use `nano` to edit the file:
 ```bash
 nano config.yaml
 ```
+
+Find and change the values for the variables noted above, maintaining the format that you see in the yaml file. Then to exit and save `nano` when finished, we can press `ctrl + x`, followed by `y` to save, then hitting `return` to keep the same name and exit. 
+
+## Running the workflow
+This won't take all that long, but it's still safer to run it in a [screen](https://astrobiomike.github.io/unix/screen-intro). So here we are starting a `screen` session called "GLDS-286":
+
+```bash
+screen -R GLDS-286
+```
+
+We need to reactivate our conda environment because we are in a a new session now:
+
+```bash
+conda activate genelab-utils
+```
+
+As we did on the [Utilizing GeneLab's metagenomics workflow](utilizing-genelab's-metagenomics-workflow page), we can first do a dry-run of the workflow, which will give us an error if there are any problems it can detect: 
+
+```bash
+snakemake --use-conda --conda-prefix ${CONDA_PREFIX}/envs -j 2 -p --dry-run
+```
+
+> **Code Breakdown**  
+> `snakemake` - this is our base command, it specifies the program we want to use
+> `--use-conda` – this specifies to use the conda environments included in the workflow
+> `--conda-prefix` – this allows us to point to where the needed conda environments should be stored. This ensures it will use the environments that have already been built if they exist already. The value listed here, `${CONDA_PREFIX}/envs`, is the default location for conda environments (the variable `${CONDA_PREFIX}` will be expanded to the appropriate location on whichever system it is run on).
+> `-j` – this lets us set how many jobs Snakemake should run concurrently (keep in mind that many of the thread and cpu parameters set in the config.yaml file will be multiplied by this)
+> `-p` – specifies to print out each command being run to the screen
+> `--dry-run` - specifies to check things and print out everything that would be run, but don't actually do anything
+
+If it ends with yellow text listing all the jobs, it isn't seeing any problems currently, and we can start the real thing by removing the `--dry-run`:
+
+```bash
+snakemake --use-conda --conda-prefix ${CONDA_PREFIX}/envs -j 2 -p
+```
+
+And it will begin running. This shouldn't take too long, but like before, we can disconnect from the `screen` we started by pressing `ctrl + a`, releasing them, then pressing `d`. 
+
+And we can check for the `screen` with:
+
+```bash
+screen -ls
+```
+
+And we can reconnect to it with:
+
+```bash
+screen -R GLDS-286
+```
+
+So long as that's what we named it above.
+
+
+## After the workflow completes
+When it's done, in the `screen` session, you should see that it is no longer running jobs, it says complete at the bottom, and it gave the normal prompt back. If there was an error somewhere, it will tell you and it will have stopped there. 
+
+If there were no errors and it finished successfully, we can close the `screen` session by typing `exit`. And we rename and then look at the summary output file that was generated, e.g.:
+
+```bash
+mv human-removed-reads/Human-read-removal-summary.tsv human-removed-reads/GLDS-286_Human-read-removal-summary.tsv
+column -ts $'\t' human-removed-reads/GLDS-286_Human-read-removal-summary.tsv
+```
+
+If there was an error, we should leave the `screen` session so we keep that text, and let me know so we can look at it together 👍 
