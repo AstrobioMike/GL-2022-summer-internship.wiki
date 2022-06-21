@@ -1,4 +1,4 @@
-The general workflow-usage instructions for GeneLab's metagenomics processing workflow can be found [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/blob/mikes-branch/Metagenomics/Illumina/workflow-usage.md). On our server, we already have `genelab-utils` installed, so we will be skipping that step below.
+> The general workflow-usage instructions for GeneLab's metagenomics processing workflow can be found [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/blob/mikes-branch/Metagenomics/Illumina/workflow-usage.md). On our server, we already have `genelab-utils` installed, so we will be skipping that step below.
 
 
 # Running the test dataset
