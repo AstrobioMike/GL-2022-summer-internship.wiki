@@ -22,5 +22,5 @@ This wiki will be updated throughout the project and then remain here forevermor
 * [Recommended materials to review](recommended-materials-to-review)
 * [Essential skills](essential-skills)
 * [Example connecting to a remote computer with `ssh`](example-connecting-to-a-remote-computer-with-ssh)
-* [Utilizing GeneLab's metagenomics workflow](utilizing-genelabs-metagenomics-workflow)
+* [Utilizing GeneLab's metagenomics workflow](utilizing-genelab's-metagenomics-workflow)
 * [Schedule](schedule)
