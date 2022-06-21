@@ -81,7 +81,7 @@
     - See [this page](utilizing-GeneLab's-metagenomics-workflow) for outline of how to do this
     - Put all command-line code that is used, and any changes to the configuration file, into a new HackMD page to document what you did
   - Process GeneLab metagenomics dataset [GLDS-286](https://genelab-data.ndc.nasa.gov/genelab/accession/GLDS-286/) 
-    - We will need to remove human reads before processing, see this page for an outline (coming soon)
+    - We will need to remove human reads before processing, see this page for an outline **(page coming soon)**
     - Again put all code and any config file changes into a new HackMD page to document your steps
 
 - **Deliverables**
