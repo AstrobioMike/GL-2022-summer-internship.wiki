@@ -76,16 +76,19 @@
     - This is mostly in R, but the code isn't important here, just the processing concepts are what we care about right now. So no worries if you are unfamiliar with R
     - What major step of processing from this tutorial page is not a part of GeneLab's [amplicon processing workflow](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Amplicon#genelab-bioinformatics-processing-pipelines-for-amplicon-sequencing-data)?
       - Why might this be the case? 
-  - Process a GeneLab metagenomics dataset with Snakemake **(we will cover more info on this in our Tuesday meeting this week)**
+  - Process the test dataset through the metagenomics workflow using Snakemake on our server
     - Being familiar with Snakemake isn't necessary to use it for this, just familiarity with the command-line is needed
-    - Which dataset(s) this will be will be determined then, based on what GeneLab needs done and our computational situation
-    - Put all command-line code that is used into a new HackMD page
+    - See here for outline of how to do this
+    - Put all command-line code that is used, and any changes to the configuration file, into a new HackMD page to document what you did
+  - Process GeneLab metagenomics dataset [GLDS-286](https://genelab-data.ndc.nasa.gov/genelab/accession/GLDS-286/) 
+    - We will need to remove human reads before processing, see here for outline
+    - Again put all code and any config file changes into a new HackMD page to document your steps
 
 - **Deliverables**
   - Questions/discussion points about the amplicon processing tutorial
   - Questions/discussion points about the metagenomics processing
-  - A new HackMD page holding any command-line commands executed while setting up or running the metagenomics processing (and add the HackMD link to your GitHub README.md)
-  - The outputs of the metagenomics processing (how we share these will depend on the size of the dataset we end up using)
+  - New HackMD pages holding any command-line commands executed while setting up or running the metagenomics processing on the test dataset and the GeneLab dataset (and add the HackMD links to your GitHub README.md)
+  - The outputs of the metagenomics processing (we will probably just look at these on our server)
 
 
 ---
