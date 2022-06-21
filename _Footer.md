@@ -1,1 +1,1 @@
-[**Home**](home) -- [**Recommended materials to review**](recommended-materials-to-review) -- [**Essential skills**](essential-skills) -- [**Example `ssh` command**](example-connecting-to-a-remote-computer-with-ssh) -- [**Schedule**](schedule)
+[**Home**](home) -- [**Recommended materials to review**](recommended-materials-to-review) -- [**Essential skills**](essential-skills) -- [**Example `ssh` command**](example-connecting-to-a-remote-computer-with-ssh) -- [**Using GeneLab's MG workflow**](utilizing-genelabs-metagenomics-workflow) -- [**Schedule**](schedule)
