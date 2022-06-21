@@ -3,4 +3,5 @@
 * [**Essential skills**](essential-skills)
 * [**Example `ssh` command**](example-connecting-to-a-remote-computer-with-ssh)
 * [**Utilizing GeneLab's metagenomics workflow**](utilizing-genelab's-metagenomics-workflow)
+* [**Removing human reads**](removing-human-reads)
 * [**Schedule**](schedule)
