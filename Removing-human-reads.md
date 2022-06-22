@@ -1,4 +1,4 @@
-> This page is expected to be followed after having already gone through the [Utilizing GeneLab's metagenomics workflow](utilizing-genelab's-metagenomics-workflow page), as that page has more explanations and links to explanations about some of the fundamentals which won't be included here.
+> This page is expected to be followed after having already gone through the [Utilizing GeneLab's metagenomics workflow page](utilizing-genelab's-metagenomics-workflow), as that page has more explanations and links to explanations about some of the fundamentals which won't be included here.
 
 All metagenomics datasets need to be screened against a reference human genome prior to being released on GeneLab. Our workflow for doing that with short reads is available [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/tree/mikes-branch/Metagenomics/Remove_human_reads_from_raw_data), with information on workflow-usage [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/blob/mikes-branch/Metagenomics/Remove_human_reads_from_raw_data/workflow-usage.md). 
 
