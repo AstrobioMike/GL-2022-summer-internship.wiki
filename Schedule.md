@@ -106,7 +106,7 @@
   -  Look at the [current metagenomics V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-metagenomics)
     - Begin making an additional HackMD page doing the same as above for amplicon (listing what is being checked, notes about how things are being checked, codeblocks of relevant portion of the code)
   - For both of the above, think about what each step is trying to check, how it is being done, and if we can improve them
-  - For both of them, you can collaborate on the same HackMD pages if wanted, or work on individual ones
+  - For both of them, you can collaborate on the same HackMD pages if wanted, or work on individual ones, or each take one of the types, whatever works 👍 
 
 - **Deliverables**
   - Newly created HackMD pages for how the current amplicon and metagenomics V+V is performed, including what is being checked, how it's being checked, codeblocks with relevant code, and any notes about how we might be able to improve what we are trying to do
