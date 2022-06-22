@@ -82,7 +82,8 @@
     - Put all command-line code that is used, and any changes to the configuration file, into a new HackMD page to document what you did
   - Process GeneLab metagenomics dataset [GLDS-286](https://genelab-data.ndc.nasa.gov/genelab/accession/GLDS-286/) 
     - We will need to remove human reads before processing, see [this page](removing-human-reads) for the outline for doing this
-    - After doing the screen for removing human reads above, move onto processing GLDS-286, see this page for an outline (**page coming soon**)
+    - After doing the screen for removing human reads above, move onto processing GLDS-286
+      - Follow the same process as we did for [running the workflow on the test dataset](utilizing-genelab's-metagenomics-workflow) to get, setup, and execute the workflow, but work in the location you created when performing the [human-read removal process](removing-human-reads) for GLDS-286, and be sure to point to the correct location to process the human-removed reads you generated when modifying the config.yaml file
     - Again put all code and any config file changes into a new HackMD page to document your steps
 
 - **Deliverables**
