@@ -118,7 +118,7 @@
 
 ### <a name="week-5"></a> Week 5 (4-Jul – 8-Jul)  
 
-We at GeneLab are going to be changing our automated V+V programs to fit into unified, organized implementation that Jonathan Oribello has been will be working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up.
+We at GeneLab are going to be changing the semi-standalone automated V+V programs I've made for amplicon and metagenomics to fit into a unified, organized implementation that Jonathan Oribello has been working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up.
 
 
 - **Tasks**
