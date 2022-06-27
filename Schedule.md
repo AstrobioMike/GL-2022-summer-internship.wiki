@@ -99,18 +99,20 @@
 ### <a name="week-4"></a> Week 4 (27-Jun – 1-Jul)  
 
 - **Tasks**
-  - Working with provided GeneLab-processed amplicon dataset outputs, run the current V+V code that GeneLab utilizes to validate the outputs prior to releasing them to the public
-  - Look at the [current amplicon V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-amplicon)
-    - Begin making a new HackMD page listing the main things that are being checked, including notes about how they are being checked, and codeblocks of the relevant portion of the code 
-  - Working with our metagenomics outputs from Week 3, run the current V+V code that GeneLab utilizes
-  -  Look at the [current metagenomics V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-metagenomics)
-    - Begin making an additional HackMD page doing the same as above for amplicon (listing what is being checked, notes about how things are being checked, codeblocks of relevant portion of the code)
-  - For both of the above, think about what each step is trying to check, how it is being done, and if we can improve them
-  - For both of them, you can collaborate on the same HackMD pages if wanted, or work on individual ones, or each take one of the types, whatever works 👍 
+  - We are going to start working with the validation of GeneLab-processed metagenomics data now 
+    - Read through [this page](metagenomics-output-validation-testing-and-building), and run the current validation program as detailed there (on either your local computer or on the server) 
+    - Look at the [current metagenomics V+V code](https://github.com/AstrobioMike/genelab-utils/blob/main/GL-validate-metagenomics) (either there or on your own computer in whatever code-editing software you prefer, if any)
+      - Begin making a new HackMD page listing the main things that are being checked, including notes about how they are being checked, and codeblocks of the relevant portion of the code (as best as you can decipher)
+        - If wanted, you can both collaborate on the same HackMD page if wanted, or work on individual ones, whatever works 👍 
+      - Think about what each step is trying to check, how it is being done, and if we can improve them
+      - In trying to figure out what things are doing, start breaking apart the primary script into your own code with just pieces of it
+        - Start keeping track of any code you put together in your GitHub for the internship
+
 
 - **Deliverables**
-  - Newly created HackMD pages for how the current amplicon and metagenomics V+V is performed, including what is being checked, how it's being checked, codeblocks with relevant code, and any notes about how we might be able to improve what we are trying to do
-  - Be sure to add the links to your GitHub README.md file
+  - A new HackMD page for how the current metagenomics V+V is performed, including what is being checked, how it's being checked, codeblocks with relevant code, and any notes about how we might be able to improve what we are trying to do
+  - Any of your own code in breaking things apart/figuring things out should be added to GitHub
+  - Be sure to add the link to the new HackMD your GitHub README.md file
 
 
 ---
