@@ -19,7 +19,7 @@ The current version of the metagenomics validation program is in my [genelab-uti
 If working on your own computer, you will need to install it with the following (after installing conda as discussed above):
 
 ```bash
-conda create -n genelab-utils -c conda-forge -c bioconda -c defaults -c astrobiomike genelab-utils
+conda create -n genelab-utils -c conda-forge -c bioconda -c defaults -c astrobiomike genelab-utils=1.0.39
 ```
 
 Whether working on our local computer or on the server, be sure to activate the `genelab-utils` conda environment like so:
