@@ -7,7 +7,7 @@
 
 If working on your own computer, you will need to have conda installed. Review [this page](https://astrobiomike.github.io/unix/conda-intro) for an introduction to conda, and see [this section](https://astrobiomike.github.io/unix/conda-intro#getting-and-installing-conda) for info on getting and installing conda at the command-line on your own computer. 
 
-**If on a Mac computer, use the Mac download command on that page. If on a windows computer but working in the WSL environment, you first want to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install), and then in that environment download and install the Linux version of conda.**
+**If on a Mac computer, use the Mac download command on that page. If on a windows computer, you first want to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install), and then in that environment download and install the Linux version of conda.**
 
 ---
 
