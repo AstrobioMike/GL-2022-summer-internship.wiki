@@ -25,4 +25,5 @@ This wiki will be updated throughout the project and then remain here forevermor
 * [Utilizing GeneLab's metagenomics workflow](utilizing-genelab's-metagenomics-workflow)
 * [Removing human reads](removing-human-reads)
 * [Metagenomics output validation testing](Metagenomics-output-validation-testing-and-building)
+* [Working towards Jonathan's V+V structure](Working-towards-Jonathan's-validation-structure)
 * [Schedule](schedule)
