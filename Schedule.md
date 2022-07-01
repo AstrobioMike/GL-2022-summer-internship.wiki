@@ -120,27 +120,23 @@
 
 ### <a name="week-5"></a> Week 5 (4-Jul – 8-Jul)  
 
-We at GeneLab are going to be changing the semi-standalone automated V+V programs I've made for amplicon and metagenomics to fit into a unified, organized implementation that Jonathan Oribello has been working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up.
+We are working towards converting the earlier automated V+V programs I've made for amplicon and metagenomics to fit into a unified, organized implementation that Jonathan Oribello has been working on [here](https://github.com/J-81/dp_tools). For our part, that will start with converting the functions/checks we already have to work the way he is setting things up. Some starting information, like setting up the proper environment and accessing the demo script Jonathan put together can be found on [this page](Working-towards-Jonathan's-validation-structure).
 
 
 - **Tasks**
-  - For both amplicon and metagenomics, take one of the check functions from Week 4's work and modify it (or write a new one) such that it is in alignment with the system Jonathan has been building. This includes:
-    - Making it return a FlagEntry style dictionary object (we'll get details about this and its keys/values from Jonathan before the time comes)
-    - It has test function that tests it with included test data
-  - Once this is clear for doing it on one for each (amplicon and metagenomics), we're going to do it for all of the check functions
-    - Keep an eye out for things that can test on the same test data, so we keep the test data size and number of files as small as possible
-- This work can be done wherever you are most comfortable, and either done all together, or separately, whatever is easiest for you
-  - But however the work is done, be sure to be adding the code to your GitHub repository – either as python files or notebooks or whatever is appropriate for how you are doing the work
+  - For metagenomics, begin converting the check functions from Week 4's work such that they are in alignment with the system Jonathan has been building. The primary component for this will be having them return the FlagEntry-style dictionary object. 
+  - For now, the test data that we have from testing the full metagenomics validation program (which we downloaded on [this section](Metagenomics-output-validation-testing-and-building#getting-mock-metagenomics-output-files-for-testing) can work for files you use when running your functions to make sure they are working as expected. 
+    - But make an explicit note of what each function is checking. I will be helping to build the smallest necessary files that we can eventually include to be incorporated into test functions that validate our check functions in an automated fashion.
+  - This work can be done wherever you are most comfortable, and either done all together, or separately, whatever is easiest for you
+  - However the work is done, be sure to be adding the code to your GitHub repository – either as python files or notebooks or whatever is appropriate for how you are doing the work
     - Make a new directory in your internship repository that is specific to modifying/re-writing these checks
-    - Keep the code and test data updated there
-    - Create a README.md in that this new directory that shows how to use/test your code and test data
-      - This can be just documenting the process of how you were building and testing things, trying to explain things that I or someone else could jump into your code and start trying things
-      - If it's easier, you can make this usage page on a HackMD, and just put the link to that in this new directory's README.md
-- You can also do this work together or individually, whatever is preferred 👍 
+    - Create a README.md in this new directory that shows how to use/test your code and how to get test data
+      - This would likely be mostly redundant with what is on [this page](Working-towards-Jonathan's-validation-structure) (involving downloading the environment yaml and installing it with conda) and what is on [this page](Metagenomics-output-validation-testing-and-building#getting-mock-metagenomics-output-files-for-testing) (with regard to downloading some test data), so feel free to just copy those parts, but then also add in how someone would get your code (like git clone, or just using `curl` on a specific url if it's all in one file, or any other way you want to explain it)
+      - The idea is to explain things such that I or someone else could set up the same environment and start using your code 👍 
 
 
 - **Deliverables**
-  - Code in a new directory in your internship GitHub repository
+  - A new directory in your internship GitHub repository that holds the above work (or links to work if it's held elsewhere), and a README.md that explains how to setup and use your code
 
 
 ---
