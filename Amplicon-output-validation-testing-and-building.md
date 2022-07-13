@@ -43,7 +43,7 @@ cd /data2/$(whoami)
 The following will download, unpack, and move us into a mock metagenomics output directory structure for testing:
 
 ```bash
-curl -L -o GL-amplicon-output-for-validation-testing.tar.gz https://figshare.com/ndownloader/files/36251874
+curl -L -o GL-amplicon-output-for-validation-testing.tar.gz https://figshare.com/ndownloader/files/36252156
 tar -xzvf GL-amplicon-output-for-validation-testing.tar.gz
 cd GL-amplicon-output-for-validation-testing/
 ```
