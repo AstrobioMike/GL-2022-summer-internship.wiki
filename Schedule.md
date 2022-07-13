@@ -146,6 +146,7 @@ We are working towards converting the earlier automated V+V programs I've made f
 
 - **Tasks**
   - Continue what we were working on for Week 5 regarding metagenomics, but also do the same for amplicon now
+  - Look for places where the same functions might work for both
     - Mock output data that can be used for testing can be grabbed as shown on [this page here](Amplicon-output-validation-testing-and-building#getting-mock-amplicon-output-files-for-testing)
     - Add this work to your GitHub repository also, same as above
       - Keep this work in a separate directory from the one you created to hold the metagenomics code above
