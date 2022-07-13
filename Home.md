@@ -19,11 +19,12 @@ This wiki will be updated throughout the project and then remain here forevermor
 
 # Wiki contents
 
+* [Schedule](schedule)
 * [Recommended materials to review](recommended-materials-to-review)
 * [Essential skills](essential-skills)
 * [Example connecting to a remote computer with `ssh`](example-connecting-to-a-remote-computer-with-ssh)
 * [Utilizing GeneLab's metagenomics workflow](utilizing-genelab's-metagenomics-workflow)
 * [Removing human reads](removing-human-reads)
 * [Metagenomics output validation testing](Metagenomics-output-validation-testing-and-building)
+* [Amplicon output validation testing](Amplicon-output-validation-testing-and-building)
 * [Working towards Jonathan's V+V structure](Working-towards-Jonathan's-validation-structure)
-* [Schedule](schedule)
