@@ -5,7 +5,7 @@
 ## Installing conda
 **If working on our server**, conda is already installed. 
 
-If working on your own computer, you will need to have conda installed. Review [this page](https://astrobiomike.github.io/unix/conda-intro) for an introduction to conda, and see [this section](https://astrobiomike.github.io/unix/conda-intro#getting-and-installing-conda) for info on getting and installing conda at the command-line on your own computer. 
+**If working on your own computer**, you will need to have conda installed. Review [this page](https://astrobiomike.github.io/unix/conda-intro) for an introduction to conda, and see [this section](https://astrobiomike.github.io/unix/conda-intro#getting-and-installing-conda) for info on getting and installing conda at the command-line on your own computer. 
 
 **If on a Mac computer, use the Mac download command on that page. If on a windows computer, you first want to install the [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install), and then in that environment download and install the Linux version of conda.**
 
@@ -16,7 +16,7 @@ The current version of the metagenomics validation program is in my [genelab-uti
 
 **If working on our server**, this is already installed there.
 
-If working on your own computer, you will need to install it with the following (after installing conda as discussed above):
+**If working on your own computer**, you will need to install it with the following (after installing conda as discussed above):
 
 ```bash
 conda create -n genelab-utils -c conda-forge -c bioconda -c defaults -c astrobiomike genelab-utils=1.0.39
@@ -38,7 +38,7 @@ conda activate genelab-utils
 cd /data2/$(whoami)
 ```
 
-If working on your own computer, then go wherever you'd like to be :) 
+**If working on your own computer**, then go wherever you'd like to be :) 
 
 The following will download, unpack, and move us into a mock metagenomics output directory structure for testing:
 
@@ -89,7 +89,7 @@ And without messing with anything, that will just give us back a message saying 
 ---
 
 ## Getting a copy of the current validation program
-When starting to break these checks apart into pieces to re-write them in a fashion that fits with Jonathan's infrastructure, it might be helpful to easily grab a copy of the program. Here is one way we can do that from the command line, but downloading it where it is stored on github:
+When starting to break these checks apart into pieces to re-write them in a fashion that fits with Jonathan's infrastructure (as we start discussing on [this page](Working-towards-Jonathan's-validation-structure)), it might be helpful to easily grab a copy of the program. Here is one way we can do that from the command line, but downloading it where it is stored on github:
 
 ```bash
 curl -LO https://raw.githubusercontent.com/AstrobioMike/genelab-utils/main/GL-validate-metagenomics
