@@ -1,4 +1,5 @@
 * [**Home**](home)
+* [**Schedule**](schedule)
 * [**Recommended materials to review**](recommended-materials-to-review)
 * [**Essential skills**](essential-skills)
 * [**Example `ssh` command**](example-connecting-to-a-remote-computer-with-ssh)
@@ -7,4 +8,3 @@
 * [**Metagenomics output validation testing**](Metagenomics-output-validation-testing-and-building)
 * [**Amplicon output validation testing**](Amplicon-output-validation-testing-and-building)
 * [**Working towards Jonathan's V+V structure**](Working-towards-Jonathan's-validation-structure)
-* [**Schedule**](schedule)
