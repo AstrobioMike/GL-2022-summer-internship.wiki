@@ -145,11 +145,15 @@ We are working towards converting the earlier automated V+V programs I've made f
 ### <a name="week-6"></a> Week 6 (11-Jul – 15-Jul)  
 
 - **Tasks**
-  - This week will be a continuation of Week 5
+  - Continue what we were working on for Week 5 regarding metagenomics, but also do the same for amplicon now
+    - Mock output data that can be used for testing can be grabbed as shown on [this page here](Amplicon-output-validation-testing-and-building#getting-mock-amplicon-output-files-for-testing)
+    - Add this work to your GitHub repository also, same as above
+      - Keep this work in a separate directory from the one you created to hold the metagenomics code above
+      - Create a README.md in this one also that shows how to use/test your code and how to get test data, same as noted in last week above, a lot of this will be the same info already prepared (and linked above) regarding setting up the conda environment and downloading test data to use. But then also add in how someone would get your code (like git clone, or just using `curl` on a specific url if it's all in one file, or any ohter way you want to explain it)
 
 - **Deliverables**
   - Updated code in your internship GitHub repository
-
+  - A new directory on GitHub that holds the additional amplicon work, and a README.md that explains how to setup and use it 👍 
 
 ---
 
