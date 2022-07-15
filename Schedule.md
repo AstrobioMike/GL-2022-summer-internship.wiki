@@ -154,10 +154,73 @@ We are working towards converting the earlier automated V+V programs I've made f
 
 - **Deliverables**
   - Updated code in your internship GitHub repository
-  - A new directory on GitHub that holds the additional amplicon work, and a README.md that explains how to setup and use it 👍 
+  - A new directory on GitHub that holds the additional amplicon work, and a README.md that explains how to setup and use it
+    - It's also fine to keep these all in your primary github directory (so no sub-directories or new folders made there), and just add new sections to the initial README.md there 👍 
 
 ---
 
+### <a name="week-7"></a> Week 7 (18-Jul – 22-Jul)  
+Part of this week (and next) will be moving forward with what you've done so far in converting Mike's amplicon and metagenomics V+V to fit Jonathan's larger V+V ecosystem, and part will be focused on improving the current GeneLab metagenomics processing workflow. For the first part, we want to break apart our functions from our V+V scripts. Keep the original scripts intact, but make copies to start breaking the functions out and begin putting them in a new file that you will import in order to pull the functions over. This is also how we can begin re-using the functions that are the same between both data types, e.g. if there is a fastq check function in both that can be or is written the same way, we only need to keep one in the functions file, and both scripts (one for each data type) can utilize the same function. Also, continue working on getting your GitHub README.md updated to explain how someone would be able to setup the environment needed, get your code, and try using it (see above for some more about that).
+
+The next thing we are planning to move on involves making a necessary improvement to the current GeneLab metagenomics processing workflow. We learned about what MAGs are from our [recommended materials](recommended-materials-to-review). The current GeneLab metagenomics processing workflow recovers MAGs if possible, and provides information about them such as quality estimates, taxonomic classification, and functional annotations. 
+
+A program called CheckM has been the gold-standard for estimating genome quality for Archaea and Bacteria for several years, and this is what is used currently by the GeneLab metagenomics workflow (see [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/blob/mikes-branch/Metagenomics/Illumina/GL-DPPD-7107.md#14b-bin-quality-assessment) for example code, and exact code in the workflow is [here](https://github.com/asaravia-butler/GeneLab_Data_Processing/blob/195bbdb760dda174e7ed943502be5a30e0621329/Metagenomics/Illumina/workflow-template/Snakefile#L551). But just a few days ago CheckM2 was release and, as all new releases aspire to be, it is an improvement in capabilities and speed, so we are going to update the GeneLab workflow accordingly.
+
+
+
+- **Tasks**
+  - Continue adding to your GitHub instructions for anyone to begin using your code, including how to set up the environment, how to get your code on their machine, how to download the test output data, and how to run it (setting the the environment and getting the test output data can be just like we've detailed on earlier pages as noted in last week's section above)
+  - Begin splitting the functions out of the amplicon and metagenomics V+V scripts you've written, such that all the functions are in their own file
+    - Keep the original files you have for the scripts, and make copies that you begin modifying to do this
+    - Remove any duplicate functions that were currently in both and doing the same thing, since we only need to maintain one of them in the functions file
+    - See if you can figure out how to be able to import the functions from the file holding them
+      - For instance, this is one way that should work if the script and file holding the functions are in the same directory:
+        - Contents of "functions.py":
+           ```
+           def introduce(name):
+
+               print("My name is " + str(name) + "\n")
+           ```
+         - Contents of "test.py":
+           ```
+           from functions import *
+
+           introduce("Mike")
+           ```
+         - Running "test.py":
+           ```
+           python test.py
+           # My name is Mike
+           ```
+
+  - Begin reading about CheckM
+    - The original paper is [here](https://genome.cshlp.org/content/25/7/1043.full.html)
+    - The preprint of the new version is [here](https://www.biorxiv.org/content/10.1101/2022.07.11.499243v1)
+
+- **Deliverables**
+  - More added to your GitHub README.md files about getting and using your code
+  - Additional files added to your GitHub including one holding all of your functions, and 2 more script files where the functions were removed, but they are imported at the top now from our new functions file (be sure to keep your original scripts that have all the functions included in them also)
+  - Begin reading about CheckM and write down any thoughts/questions/terminology you'd want to talk about
+    - I will prepare a page about installing and running it soon, but feel free to begin trying on your own (either the new or old version, or both)
+    - You would need at least one genome to run on it, you could download and uncompress one with the following:
+        ```
+        curl -L -o test-genome.fa.gz https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/GCF_000005845.2_ASM584v2_genomic.fna.gz
+        gunzip test-genome.fa.gz
+        ```
+---
+
+### <a name="week-8"></a> Week 8* (25-Jul – 29-Jul)  
+This week will continue what we started working on in Week 7. But will also be updated according to where we are, and how available or not Mike is while away.
+
+---
+
+### <a name="week-9"></a> Week 9* (1-Aug – 5-Aug)  
+This week is continuing what we've been working on during Weeks 7 and 8. But will also be updated according to where we are, and how available or not Mike is while away.
+
+---
+
+
+<!--
 
 ### <a name="week-7"></a> Week 7 (18-Jul – 22-Jul)  
 We learned about what MAGs are from our [recommended materials](recommended-materials-to-review). The current GeneLab metagenomics processing workflow recovers MAGs if possible, and provides information about them such as quality estimates, taxonomic classification, and functional annotations. But it doesn't currently provide information about the representation of those MAGs across the samples. From the currently produced outputs, we are going to: 1) de-replicate the recovered MAGs; 2) map each samples' reads to a database of our de-replicated MAGs; 3) create a table of mean coverage for each de-replicated MAG across all samples. Weeks 7, 8, and 9 are going to be dedicated to this. More detailed example pages will be created before we get here 🙂 
@@ -219,6 +282,7 @@ This week is continuing what we've started figuring out in Weeks 7 and 8. So far
 
 ---
 
+-->
 
 ### <a name="week-10"></a> Week 10 (8-Aug – 12-Aug)  
 
