@@ -3,6 +3,10 @@
 > This page includes how to set up the environment and download the demo script he put together to show how things should ultimately be structured, as well as some general info and links 👍 
 
 ---
+> **NOTE**
+> Returning to this in the future, I had trouble installing things with later versions of conda. I ended up reinstalling conda from scratch with an older version, 4.12 is what I had on another machine that worked, so I went with that. The miniconda archives are [here](https://repo.anaconda.com/miniconda/).
+
+---
 
 ## Installing dp_tools
 At the [dp_tools github](https://github.com/J-81/dp_tools), there is a conda environment yaml file we can use to set up the environment on our computers. We can download it with the following:
