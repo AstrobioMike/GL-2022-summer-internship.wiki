@@ -4,27 +4,33 @@
 
 ---
 > **NOTE**  
-> Returning to this in the future, I had trouble installing things with later versions of conda. I ended up reinstalling conda from scratch with an older version, 4.12 is what I had on another machine that worked, so I went with that. The miniconda archives are [here](https://repo.anaconda.com/miniconda/). (Also note that after the conda install, the mamba install would update conda unless explicitly specifying older versions, e.g. `conda install -y -c conda-forge mamba=1.1.0 conda=4.12.0`.)
+> The dp-tools yaml below is out dated now, returning to this in the future (23-May-2023), I had trouble installing things with later versions of conda. We can use a later version of things now. Here is one process to install dp-tools:
+> ```bash
+> conda install -y -c conda-forge mamba
+> mamba create -y -n dp-tools-1.1.9 -c conda-forge -c bioconda -c defaults python==3.10.6 samtools==1.16.1 pip==22.2.2
+> conda activate dp-tools-1.1.9
+> python -m pip install https://github.com/J-81/dp_tools/archive/refs/tags/1.1.9.tar.gz
+> ```
 
 ---
 
-## Installing dp_tools
+## Installing dp_tools (outdated, see above note)
 At the [dp_tools github](https://github.com/J-81/dp_tools), there is a conda environment yaml file we can use to set up the environment on our computers. We can download it with the following:
 
 ```bash
-curl -L -o dp_tools-condaEnv.yaml https://raw.githubusercontent.com/J-81/dp_tools/main/condaEnv.yaml
+# curl -L -o dp_tools-condaEnv.yaml https://raw.githubusercontent.com/J-81/dp_tools/main/condaEnv.yaml
 ```
 
 We previously installed conda when going through the [Metagenomics output validation testing and building page](Metagenomics-output-validation-testing-and-building), here is how we can use that to install dp_tools from the environment yaml file we just downloaded:
 
 ```bash
-conda env create -f dp_tools-condaEnv.yaml
+# conda env create -f dp_tools-condaEnv.yaml
 ```
 
 And then we would activate that environment with:
 
 ```bash
-conda activate dp_tools
+# conda activate dp_tools
 ```
 
 ---
