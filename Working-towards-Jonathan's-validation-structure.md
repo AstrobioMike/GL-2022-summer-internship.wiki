@@ -3,8 +3,8 @@
 > This page includes how to set up the environment and download the demo script he put together to show how things should ultimately be structured, as well as some general info and links 👍 
 
 ---
-> **NOTE**
-> Returning to this in the future, I had trouble installing things with later versions of conda. I ended up reinstalling conda from scratch with an older version, 4.12 is what I had on another machine that worked, so I went with that. The miniconda archives are [here](https://repo.anaconda.com/miniconda/).
+> **NOTE**  
+> Returning to this in the future, I had trouble installing things with later versions of conda. I ended up reinstalling conda from scratch with an older version, 4.12 is what I had on another machine that worked, so I went with that. The miniconda archives are [here](https://repo.anaconda.com/miniconda/). (Also note that after the conda install, the mamba install would update conda unless explicitly installing another version, e.g. `conda install -c conda-forge mamba=1.1.0 -y`.)
 
 ---
 
